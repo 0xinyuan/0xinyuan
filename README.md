@@ -50,7 +50,7 @@ Building a voice interviewer taught me where real-time voice breaks: interruptio
 - University of Waterloo. Master of Management Sciences.
 - Shanghai Jiao Tong University. Mechanical Engineering.
 
-[LinkedIn](https://www.linkedin.com/in/xinyuanwu888)
+Contact: [LinkedIn](https://www.linkedin.com/in/xinyuanwu888)
 
 ---
 
